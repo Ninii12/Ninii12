@@ -1,3 +1,8 @@
+<div align="center">
+  <img src="./a_clean_minimal_aesthetic_coder_style_banner_in.png" width="100%" alt="Nancy's GitHub banner">
+</div>
+
+<br>
 
 <div align="center">
 
