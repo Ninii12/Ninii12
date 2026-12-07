@@ -40,7 +40,7 @@ I'm someone who loves creativity, experimenting with ideas, and making things ju
 | **MIWA** | An AI creative director concept for visual content |
 | **StickyNotes** | A minimal floating sticky notes app for macOS |
 | **Portfolio** | My creative portfolio & social media concept projects |
-| **Light's Archive** | A personal app project built with Flutter |
+| **Archive Library** | A personal app project built with Flutter |
 
 ### ☁️ My toolbox
 
