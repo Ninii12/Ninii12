@@ -1,71 +1,68 @@
 <div align="center">
   <img src="./a_clean_minimal_aesthetic_coder_style_banner_in.png" width="100%" alt="Nancy's GitHub banner">
-</div>
 
-<br>
+  <h1>Nancy Lawrance R. ✷</h1>
+  <p><strong>Creative mind · visual storyteller · vibe coder</strong></p>
+  <p>Turning random ideas into thoughtful little things.</p>
 
-<div align="center">
-
-# Nancy Lawrance R. ✷
-
-### creative mind · visual storyteller · vibe coder
-
-*Turning random ideas into creative things.*
-
-<br>
-
-[ portfolio ](https://ninii12.github.io/) · [ github ](https://github.com/Ninii12)
-
+  <a href="https://ninii12.github.io/">Portfolio</a> ·
+  <a href="https://github.com/Ninii12">GitHub</a>
 </div>
 
 ---
 
 ### ✿ A little about me
 
-I'm someone who loves creativity, experimenting with ideas, and making things just because I can.
+I love creativity, experimenting with ideas, and making things just because I can. Lately, that means exploring visual storytelling, content projects, and small apps built with AI-assisted coding.
 
-- 🎬 Exploring social media, content & visual storytelling
-- 🎨 Into creative concepts, editing & design
-- 💻 Building little apps with AI-assisted coding
+- 🎬 Social media, content and visual storytelling
+- 🎨 Creative concepts, editing and design
+- 💻 Small apps with React, SwiftUI and Flutter
 - 🐈 Often inspired by my cats and the chaos around them
 
 ### ✷ Things I enjoy
 
 `Creative direction` · `Content ideas` · `Video editing` · `Visual design` · `Vibe coding`
 
-### ⌘ My little projects
+### ⌘ A few things I've made
 
-| Project | What it is |
-|---|---|
-| **MIWA** | An AI creative director concept for visual content |
-| **StickyNotes** | A minimal floating sticky notes app for macOS |
-| **Portfolio** | My creative portfolio & social media concept projects |
-| **Archive Library** | A personal app project built with Flutter |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>☁️ Content Club</h3>
+      <p>A quiet place to plan your next great post. A warm, editorial social content planner for ideas, campaigns and schedules.</p>
+      <p><a href="https://github.com/Ninii12/Content-Club">View project ↗</a></p>
+      <sub>React · TypeScript · IndexedDB</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🗒️ StickyNotes</h3>
+      <p>A native macOS sticky notes app with movable notes, personal colors, photos and always-on-top pinning.</p>
+      <p><a href="https://github.com/Ninii12/StickyNotes">View project ↗</a></p>
+      <sub>Swift · SwiftUI · AppKit</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>✷ MIWA</h3>
+      <p>An AI creative director concept for visual content, currently taking shape.</p>
+      <p><a href="https://github.com/Ninii12/Miwa">View project ↗</a></p>
+      <sub>React · TypeScript · Vite</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📚 Archive Library</h3>
+      <p>A personal app project exploring a library for things worth keeping.</p>
+      <p><a href="https://github.com/Ninii12/Archive-Library">View project ↗</a></p>
+      <sub>Flutter · Dart</sub>
+    </td>
+  </tr>
+</table>
 
 ### ☁️ My toolbox
 
-`ChatGPT` `OpenCode` `GitHub` `CapCut` `VN` `Instagram Edits` `SwiftUI` `Flutter`
+`ChatGPT` · `OpenCode` · `GitHub` · `CapCut` · `VN` · `Instagram Edits` · `SwiftUI` · `Flutter`
 
 ---
 
 <div align="center">
-
-*currently learning, creating & figuring things out ✷*
-
+  <sub>Currently learning, creating & figuring things out ✷</sub>
 </div>
-
-
-<!--
-**Ninii12/Ninii12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
