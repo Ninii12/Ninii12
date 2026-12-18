@@ -1,11 +1,9 @@
 <div align="center">
-  <img src="./a_clean_minimal_aesthetic_coder_style_banner_in.png" width="100%" alt="Nancy's GitHub banner">
+  <img src="./profile-banner-japan.jpg" width="100%" alt="Nancy's GitHub banner">
 
   <br><br>
 
-  <img src="https://readme-typing-svg.demolab.com?font=DM+Sans&weight=500&size=16&duration=3200&pause=900&color=857A70&center=true&vCenter=true&width=500&lines=Creative+mind+%C2%B7+visual+storyteller+%C2%B7+vibe+coder;Turning+random+ideas+into+thoughtful+little+things" alt="Creative mind, visual storyteller, vibe coder">
-
-  <h1>Nancy Lawrance R. ✷</h1>
+  <h1>Nancy Lawrance</h1>
 
   <p>
     <a href="https://ninii12.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-f5eee5?style=flat-square&logoColor=776c62" alt="Portfolio"></a>
