@@ -8,7 +8,9 @@
   <p>
     <a href="https://ninii12.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-f5eee5?style=flat-square&logoColor=776c62" alt="Portfolio"></a>
     &nbsp;
-    <a href="https://github.com/Ninii12"><img src="https://img.shields.io/badge/GITHUB-f5eee5?style=flat-square&logo=github&logoColor=776c62" alt="GitHub"></a>\n    &nbsp;\n    <a href="https://nini-lately.endlesswaterlily16.chatgpt.site"><img src="https://img.shields.io/badge/NINI%2C%20LATELY-fbb2c0?style=flat-square&logoColor=70354d" alt="Nini, Lately"></a>
+    <a href="https://github.com/Ninii12"><img src="https://img.shields.io/badge/GITHUB-f5eee5?style=flat-square&logo=github&logoColor=776c62" alt="GitHub"></a>
+    &nbsp;
+    <a href="https://nini-lately.endlesswaterlily16.chatgpt.site"><img src="https://img.shields.io/badge/NINI%2C%20LATELY-fbb2c0?style=flat-square&logoColor=70354d" alt="Nini, Lately"></a>
   </p>
 </div>
 
